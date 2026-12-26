@@ -26,6 +26,10 @@ These are numerical solutions in double precision, not exact proofs that such ru
 
 Choose a symmetry group, count the free parameters against the number of invariant polynomials to get a target number of points, start from random points spread out by repulsion, then solve the moment equations by Levenberg-Marquardt.
 
+## License
+
+[CC BY 4.0](LICENSE): you may share and adapt this work, including commercially, if you credit Cyrus White (whiteshade15).
+
 ## References
 
 1. A. S. Popov, Cubature formulas on a sphere invariant under the dihedral group of rotations with inversion D5d, Sib. Electron. Math. Rep. 15 (2018), 389–396. doi:10.17377/semi.2018.15.035
